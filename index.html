@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Solar - Future of Energy</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                NEXUS SOLAR
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-gradient">POWERING TOMORROW</span>
+                    <span class="title-sub">WITH QUANTUM SOLAR TECHNOLOGY</span>
+                </h1>
+                <p class="hero-description">Harness the power of advanced nanotechnology and AI-optimized energy conversion for unprecedented efficiency.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('products')">Explore Tech</button>
+                    <button class="btn btn-secondary">Energy Calculator</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-panel"></div>
+                <div class="energy-orb"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">QUANTUM SERIES</h2>
+                <p class="section-subtitle">Next-generation solar technology</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge">AI OPTIMIZED</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Quantum 150W Panel">
+                        <div class="product-overlay">
+                            <div class="tech-specs">
+                                <div class="spec">Efficiency: 24.5%</div>
+                                <div class="spec">Nanocell Technology</div>
+                                <div class="spec">Smart Tracking</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>QUANTUM 150W</h3>
+                        <p class="product-description">Compact powerhouse with adaptive light absorption</p>
+                        <div class="product-features">
+                            <span class="feature">◉ Self-cleaning surface</span>
+                            <span class="feature">◉ IoT enabled</span>
+                        </div>
+                        <div class="product-price">$249<span class="price-note">/unit</span></div>
+                        <div class="product-actions">
+                            <button class="btn-buy" onclick="showOrderModal('QUANTUM 150W', 249)">BUY NOW</button>
+                            <button class="btn-learn" onclick="showProductDetails('quantum-150')">LEARN MORE</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge">HYBRID CELL</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Nova 330W Panel">
+                        <div class="product-overlay">
+                            <div class="tech-specs">
+                                <div class="spec">Efficiency: 26.8%</div>
+                                <div class="spec">Bifacial Cells</div>
+                                <div class="spec">Weather Adaptive</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>NOVA 330W</h3>
+                        <p class="product-description">Dual-sided energy capture with smart weather resistance</p>
+                        <div class="product-features">
+                            <span class="feature">◉ Bifacial design</span>
+                            <span class="feature">◉ Storm resistant</span>
+                        </div>
+                        <div class="product-price">$449<span class="price-note">/unit</span></div>
+                        <div class="product-actions">
+                            <button class="btn-buy" onclick="showOrderModal('NOVA 330W', 449)">BUY NOW</button>
+                            <button class="btn-learn" onclick="showProductDetails('nova-330')">LEARN MORE</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-badge">QUANTUM DOT</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Fusion 450W Panel">
+                        <div class="product-overlay">
+                            <div class="tech-specs">
+                                <div class="spec">Efficiency: 28.2%</div>
+                                <div class="spec">Quantum Dot</div>
+                                <div class="spec">AI Optimized</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>FUSION 450W</h3>
+                        <p class="product-description">Advanced quantum dot technology for maximum efficiency</p>
+                        <div class="product-features">
+                            <span class="feature">◉ Quantum dot cells</span>
+                            <span class="feature">◉ Cloud optimization</span>
+                        </div>
+                        <div class="product-price">$599<span class="price-note">/unit</span></div>
+                        <div class="product-actions">
+                            <button class="btn-buy" onclick="showOrderModal('FUSION 450W', 599)">BUY NOW</button>
+                            <button class="btn-learn" onclick="showProductDetails('fusion-450')">LEARN MORE</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge">NEURAL GRID</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Titan 500W Panel">
+                        <div class="product-overlay">
+                            <div class="tech-specs">
+                                <div class="spec">Efficiency: 29.5%</div>
+                                <div class="spec">Neural Network</div>
+                                <div class="spec">Grid Intelligence</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>TITAN 500W</h3>
+                        <p class="product-description">Commercial-grade with neural network optimization</p>
+                        <div class="product-features">
+                            <span class="feature">◉ Neural optimization</span>
+                            <span class="feature">◉ Smart grid sync</span>
+                        </div>
+                        <div class="product-price">$699<span class="price-note">/unit</span></div>
+                        <div class="product-actions">
+                            <button class="btn-buy" onclick="showOrderModal('TITAN 500W', 699)">BUY NOW</button>
+                            <button class="btn-learn" onclick="showProductDetails('titan-500')">LEARN MORE</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>BEYOND SOLAR</h2>
+                    <p class="about-description">
+                        We're pioneering the next evolution in renewable energy. Our quantum-enhanced solar technology 
+                        leverages advanced nanomaterials and artificial intelligence to achieve unprecedented efficiency 
+                        rates previously thought impossible.
+                    </p>
+                    <div class="tech-stats">
+                        <div class="stat">
+                            <div class="stat-number">47%</div>
+                            <div class="stat-label">More Efficient</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">AI</div>
+                            <div class="stat-label">Powered</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">∞</div>
+                            <div class="stat-label">Sustainable</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="tech-sphere"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">GET IN TOUCH</h2>
+                <p class="section-subtitle">Join the energy revolution</p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚡</span>
+                    NEXUS SOLAR
+                </div>
+                <p>The future of energy, today.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3>ORDER <span id="modalProductName"></span></h3>
+            <div class="modal-price">$<span id="modalPrice"></span></div>
+            <form class="order-form">
+                <div class="form-group">
+                    <input type="text" id="orderName" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="orderEmail" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="number" id="orderQuantity" placeholder="Quantity" min="1" value="1" required>
+                </div>
+                <button type="submit" class="btn btn-primary">COMPLETE ORDER</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
